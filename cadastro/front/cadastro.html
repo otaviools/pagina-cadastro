@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de Cadastro</title>
+  <link rel="stylesheet" href="cadastro.css">
+  <link rel="icon" type="image/svg" href="/img/favicon.svg">
+</head>
+
+<body>
+  <!-- <img src="/imgCadastro/shape.svg" alt="" class="imagem"> -->
+  <div class="pacote">
+
+    <div class="form-pacote logar">
+      <form action="" id="form-login">
+        <h2>Entrar</h2>
+        <div class="input-grupo">
+          <input type="email" id="emailLogin" required>
+          <label for="emailLogin">Email</label>
+        </div>
+        <div class="input-grupo">
+          <input type="password" required id="senhaLogin" autocomplete="current-password">
+          <label for="senhaLogin">Senha</label>
+          <span class="toggleSenha" data-target="senhaLogin" title="Mostrar / ocultar senha">👁️</span>
+        </div>
+        <div class="lembrar">
+          <label><input type="checkbox"> Lembrar-me</label>
+        </div>
+        <button type="submit">Entrar</button>
+        <div class="cadastro-link">
+          <p>Não tem uma conta? <a href="#" class="cadastroBtn-link">Cadastre-se</a></p>
+        </div>
+      </form>
+    </div>
+
+    <div class="form-pacote cadastro">
+      <form action="" id="form-cadastro">
+        <h2>Cadastrar</h2>
+        <div class="input-grupo">
+          <input type="text" class="nome" id="campo-nome" required>
+          <label for="campo-nome">Nome</label>
+        </div>
+        <div class="input-grupo">
+          <input type="text" class="cpf" id="campo-cpf" required>
+          <label for="campo-cpf">CPF</label>
+        </div>
+        <div class="input-grupo">
+          <input type="email" class="email" id="campo-email" required>
+          <label for="campo-email">Email</label>
+        </div>
+        <div class="input-grupo">
+          <input type="password" required id="senhaCadastro" autocomplete="new-password">
+          <label for="senhaCadastro">Senha</label>
+          <span class="toggleSenha" data-target="senhaCadastro" title="Mostrar / ocultar senha">👁️</span>
+        </div>
+        <div class="lembrar">
+          <label><input type="checkbox" id="campo-termos" required> Eu Aceito os Termos & Condições</label>
+        </div>
+        <button type="submit">Cadastrar</button>
+        <div class="cadastro-link">
+          <p>Possui uma conta? <a href="#" class="logarBtn-link">Entrar</a></p>
+        </div>
+      </form>
+    </div>
+  </div>
+  <!-- <div class="container-excluir">
+    <p class="p-nome">Pedro (ID: 12)</p>
+    <button onclick="excluir(12)">Excluir</button>
+  </div> -->
+  <script src="script.js" defer></script>
+</body>
+
+</html>

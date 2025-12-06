@@ -1,0 +1,242 @@
+@font-face {
+  font-family: Poppins Regular;
+  src: url("/front/Poppins/Poppins-Regular.ttf");
+}
+
+@font-face {
+  font-family: Poppins Bold;
+  src: url("/front/Poppins/Poppins-Bold.ttf");
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins Regular, sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 80px;
+  background-color: #1d1d1d;
+}
+
+img {
+  width: 50%;
+  object-fit: contain;
+  animation: flutuar 6s ease-in-out infinite;
+}
+
+@keyframes flutuar {
+  0% {
+    transform: translateY(0px) rotate(0deg) scale(1);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg) scale(1);
+  }
+  100% {
+    transform: translateY(0px) rotate(0deg) scale(1);
+  }
+}
+
+.pacote {
+  width: 500px;
+  height: 500px;
+  border-radius: 20px;
+  margin-right: 50px;
+  padding: 40px;
+  overflow: hidden;
+}
+.pacote {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: aparecer 0.8s ease-out forwards;
+}
+
+@keyframes aparecer {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.form-pacote {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  transition: 1s ease-in-out;
+}
+
+.pacote.active .form-pacote.logar {
+  transform: translateY(-500px);
+}
+.pacote .form-pacote.cadastro {
+  position: relative;
+  top: 70px;
+}
+.pacote.active .form-pacote.cadastro {
+  transform: translateY(-500px);
+}
+
+h2 {
+  font-size: 30px;
+  color: #fff;
+  text-align: center;
+  font-family: Poppins Bold;
+}
+
+.input-grupo {
+  position: relative;
+  margin: 30px 0;
+  border-bottom: 2px solid #fff;
+}
+
+.input-grupo label {
+  position: absolute;
+  top: 50%;
+  left: 5px;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: #fff;
+  pointer-events: none;
+  transition: 0.5s;
+}
+
+.input-grupo input {
+  width: 320px;
+  height: 40px;
+  font-size: 16px;
+  color: #fff;
+  padding: 0 5px;
+  background: transparent;
+  border: none;
+  outline: none;
+}
+.input-grupo input:focus ~ label,
+.input-grupo input:valid ~ label {
+  top: -5px;
+}
+
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px #1d1d1d inset !important;
+  -webkit-text-fill-color: #fff !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #1d1d1d inset !important;
+  -webkit-text-fill-color: #fff !important;
+}
+
+input:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.lembrar {
+  margin: -5px 0 15px 5px;
+}
+.lembrar label {
+  color: #fff;
+  font-size: 14px;
+}
+.lembrar label input {
+  accent-color: #1ebb68;
+}
+
+button {
+  position: relative;
+  width: 100%;
+  height: 40px;
+  background: #1ebb68;
+  box-shadow: 0 0 10px #1ebb68;
+  font-size: 16px;
+  color: #1d1d1d;
+  font-weight: 500;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.cadastro-link {
+  font-size: 14px;
+  text-align: center;
+  margin: 15px 0;
+}
+
+.cadastro-link p {
+  color: #fff;
+}
+.cadastro-link p a {
+  color: #1ebb68;
+  text-decoration: none;
+}
+
+.cadastro-link p a:hover {
+  text-decoration: underline;
+}
+
+.input-grupo input {
+  padding-right: 40px;
+}
+
+.toggleSenha {
+  position: absolute;
+  right: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #fff;
+  cursor: pointer;
+  font-size: 18px;
+  user-select: none;
+  opacity: 0.9;
+  transition: 0.15s;
+  z-index: 2;
+}
+
+.toggleSenha:hover {
+  opacity: 1;
+}
+
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px #1d1d1d inset !important;
+  -webkit-text-fill-color: #fff !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #1d1d1d inset !important;
+  -webkit-text-fill-color: #fff !important;
+}
+
+input:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.container-excluir {
+  padding: 20px;
+}
+
+.p-nome {
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  body {
+    gap: 0;
+    padding: 20px;
+  }
+  .pacote {
+    margin: 0;
+  }
+  img {
+    display: none;
+  }
+}
